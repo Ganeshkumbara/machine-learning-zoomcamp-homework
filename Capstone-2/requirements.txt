@@ -1,0 +1,16 @@
+# Core dependencies for Airbnb India Price Prediction
+pandas
+numpy
+scikit-learn
+xgboost
+
+# Visualization
+matplotlib
+seaborn
+
+# Web service
+Flask
+gunicorn
+
+# Additional utilities
+requests

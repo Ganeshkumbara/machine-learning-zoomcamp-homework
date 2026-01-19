@@ -1,0 +1,11 @@
+# Example input for testing the API
+
+{
+  "address": "Mumbai, Maharashtra, India",
+  "location_lat": 19.0760,
+  "location_lng": 72.8777,
+  "numberOfGuests": 4,
+  "roomType": "Entire condo",
+  "stars": 4.8,
+  "isHostedBySuperhost": true
+}
