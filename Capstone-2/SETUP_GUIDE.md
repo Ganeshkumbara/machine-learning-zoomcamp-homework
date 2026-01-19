@@ -64,26 +64,3 @@ curl -X POST http://localhost:5000/predict \
   }'
 ```
 
-## Common Issues
-
-**Issue**: Model not found
-**Solution**: Run `python train.py` first
-
-**Issue**: Port 5000 already in use
-**Solution**: Change port in predict.py or stop other service
-
-**Issue**: Import errors
-**Solution**: Ensure virtual environment is activated and dependencies installed
-
-## Project Scoring Checklist
-
-✅ **Problem Description** (2 pts): Comprehensive README with context and use cases  
-✅ **EDA** (2 pts): Extensive analysis with distributions, correlations, feature importance  
-✅ **Model Training** (3 pts): Multiple models + hyperparameter tuning (Ridge, Lasso, RF, GB, XGBoost)  
-✅ **Script Export** (1 pt): train.py with full training pipeline  
-✅ **Reproducibility** (1 pt): Dataset included, notebook and scripts executable  
-✅ **Deployment** (1 pt): Flask API with multiple endpoints  
-✅ **Dependencies** (2 pts): requirements.txt + Pipfile + virtual env instructions  
-✅ **Containerization** (2 pts): Dockerfile + build/run instructions  
-
-**Total**: 14 points
